@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title><img src="logo clean.png" alt="AZIZI IT Logo" class="h-10"> — Solutions & Développement</title>
+  <meta name="description" content="AZIZI IT - Développement web & mobile, solutions sur mesure, maintenance et accompagnement digital." />
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- AOS for simple animations -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <style>
+    /* Custom gradients and small overrides */
+    :root{
+      --brand-1: #0ea5a4; /* teal */
+      --brand-2: #7c3aed; /* violet */
+    }
+    .gradient-hero{ background: linear-gradient(120deg,var(--brand-2) 0%, var(--brand-1) 100%); }
+    .glass{ background: rgba(255,255,255,0.06); backdrop-filter: blur(6px); }
+  </style>
+</head>
+<body class="antialiased text-slate-200 bg-gradient-to-b from-slate-900 via-slate-900 to-slate-800">
+
+  <!-- NAVBAR -->
+  <header class="fixed w-full z-50">
+    <div class="max-w-6xl mx-auto px-6">
+      <nav class="flex items-center justify-between py-4">
+        <a href="#home" class="flex items-center gap-3 text-white font-semibold text-lg">
+          <!-- <div class="w-10 h-10 rounded-md flex items-center justify-center gradient-hero shadow-lg">AI</div>
+          <span class="ml-1">AZIZI IT</span> -->
+          <img src="logo clean.png" alt="AZIZI IT Logo" class=" h-24 flex items-center justify-center">
+        </a>
+
+        <div class="hidden md:flex items-center gap-6 text-slate-200">
+          <a href="#services" class="hover:text-white">Services</a>
+          <div class="relative group">
+            <button class="flex items-center gap-2 hover:text-white focus:outline-none">Solutions
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+            </button>
+            <!-- dropdown -->
+            <div class="absolute right-0 mt-3 w-56 glass rounded-md p-3 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all">
+              <a href="#portfolio" class="block py-2 px-3 rounded hover:bg-white/10">opticPRO — Solution optique</a>
+              <a href="#portfolio" class="block py-2 px-3 rounded hover:bg-white/10">TaskIT — Gestion d'interventions</a>
+              <a href="#portfolio" class="block py-2 px-3 rounded hover:bg-white/10">Tasakura Voyage — Agence</a>
+            </div>
+          </div>
+          <a href="#portfolio" class="hover:text-white">Portfolio</a>
+          <a href="#contact" class="hover:text-white">Contact</a>
+        </div>
+
+        <!-- Mobile menu button -->
+        <div class="md:hidden">
+          <button id="btnMobile" class="p-2 rounded-md bg-white/5">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" /></svg>
+          </button>
+        </div>
+      </nav>
+    </div>
+
+    <!-- Mobile menu panel -->
+    <div id="mobileMenu" class="hidden md:hidden bg-slate-900/80 border-t border-slate-800">
+      <div class="px-6 py-6 flex flex-col gap-3">
+        <a href="#services" class="py-2">Services</a>
+        <details class="py-2">
+          <summary class="cursor-pointer">Solutions</summary>
+          <a href="#portfolio" class="block py-1 pl-4">opticPRO — Solution optique</a>
+          <a href="#portfolio" class="block py-1 pl-4">TaskIT — Gestion d'interventions</a>
+        </details>
+        <a href="#portfolio" class="py-2">Portfolio</a>
+        <a href="#contact" class="py-2">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="pt-24">
+    <div class="max-w-6xl mx-auto px-6 py-20 grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+      <div data-aos="fade-up">
+        <h1 class="text-4xl md:text-5xl font-extrabold leading-tight">AZIZI IT — Solutions numériques créatives</h1>
+        <p class="mt-6 text-slate-300 max-w-xl">Développement web & mobile, applications sur mesure, maintenance et accompagnement digital. J'accompagne les entreprises et artisans dans leur transformation numérique avec des solutions performantes et élégantes.</p>
+
+        <div class="mt-8 flex gap-4">
+          <a href="#contact" class="inline-block px-6 py-3 rounded-md font-medium gradient-hero shadow-lg">Contactez-moi</a>
+          <a href="#portfolio" class="inline-block px-6 py-3 rounded-md font-medium border border-white/10 hover:bg-white/5">Voir les réalisations</a>
+        </div>
+
+        <div class="mt-8 grid grid-cols-2 gap-3 text-sm text-slate-400">
+          <div>
+            <div class="text-slate-200 font-semibold">Statut</div>
+            Entrepreneur individuel • Auto‑entrepreneur
+          </div>
+          <div>
+            <div class="text-slate-200 font-semibold">Localisation</div>
+            Toulouse, France
+          </div>
+        </div>
+      </div>
+
+      <div data-aos="zoom-in" class="relative">
+        <div class="h-80 md:h-96 w-full rounded-2xl overflow-hidden shadow-2xl">
+          <img alt="workspace" src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=1600&auto=format&fit=crop&ixlib=rb-4.0.3&s=abcdef" class="object-cover w-full h-full"/>
+        </div>
+        <div class="absolute -right-8 -bottom-8 w-44 h-44 rounded-full gradient-hero blur-3xl opacity-60"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="py-20">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="text-center mb-12" data-aos="fade-up">
+        <h2 class="text-3xl font-bold">Services</h2>
+        <p class="mt-3 text-slate-400 max-w-2xl mx-auto">Solutions sur mesure pour startups, PME et artisans — du site vitrine à l'application métier.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <article data-aos="fade-up" class="p-6 glass rounded-xl border border-white/5">
+          <h3 class="text-xl font-semibold">Développement Web</h3>
+          <p class="mt-3 text-slate-300">Sites vitrines, plateformes e‑commerce, applications web sur mesure (Symfony, Laravel, React).</p>
+          <ul class="mt-4 text-sm text-slate-400 space-y-1">
+            <li>Architecture & intégration</li>
+            <li>Optimisation SEO & performance</li>
+            <li>Maintenance et montée en charge</li>
+          </ul>
+        </article>
+
+        <article data-aos="fade-up" data-aos-delay="80" class="p-6 glass rounded-xl border border-white/5">
+          <h3 class="text-xl font-semibold">Développement Mobile</h3>
+          <p class="mt-3 text-slate-300">Applications cross‑platform (React Native) et PWA pour toucher vos utilisateurs partout.</p>
+          <ul class="mt-4 text-sm text-slate-400 space-y-1">
+            <li>UX / UI collaboratif</li>
+            <li>Publication App Store & Play Store</li>
+            <li>Support et mises à jour</li>
+          </ul>
+        </article>
+
+        <article data-aos="fade-up" data-aos-delay="160" class="p-6 glass rounded-xl border border-white/5">
+          <h3 class="text-xl font-semibold">Accompagnement & Conseil</h3>
+          <p class="mt-3 text-slate-300">Audit technique, architecture cloud, automatisation et formation des équipes.</p>
+          <ul class="mt-4 text-sm text-slate-400 space-y-1">
+            <li>Migrations & hébergement</li>
+            <li>CI/CD et sécurité</li>
+            <li>Plan de monétisation</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section id="portfolio" class="py-20 bg-slate-900/30">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="text-center mb-10" data-aos="fade-up">
+        <h2 class="text-3xl font-bold">Réalisations</h2>
+        <p class="mt-3 text-slate-400">Quelques projets marquants et solutions proposées.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- opticPRO card (important, link to details) -->
+        <article data-aos="fade-up" class="p-6 bg-gradient-to-b from-indigo-900/40 to-teal-900/30 rounded-xl border border-white/5">
+          <h3 class="text-xl font-semibold">opticPRO</h3>
+          <p class="mt-2 text-slate-200">Solution complète pour opticiens : gestion des articles, clients, rendez‑vous et caisse.</p>
+          <div class="mt-4 flex items-center gap-3">
+            <a href="#opticpro" class="text-sm px-4 py-2 rounded bg-white/8">En savoir +</a>
+            <a href="https://medazizi.github.io/OpticPro_Front/" class="text-sm px-4 py-2 rounded border border-white/10">Visiter (demo)</a>
+          </div>
+        </article>
+
+        <article data-aos="fade-up" data-aos-delay="80" class="p-6 glass rounded-xl border border-white/5">
+          <h3 class="text-xl font-semibold">TaskIT</h3>
+          <p class="mt-2 text-slate-300">Plateforme de gestion d'interventions pour artisans et techniciens.</p>
+        </article>
+
+        <article data-aos="fade-up" data-aos-delay="160" class="p-6 glass rounded-xl border border-white/5">
+          <h3 class="text-xl font-semibold">Tasakura Voyage</h3>
+          <p class="mt-2 text-slate-300">Site web d'agence de voyage, réservation et gestion des circuits.</p>
+        </article>
+      </div>
+
+      <!-- more details -->
+      <div id="opticpro" class="mt-12 p-6 glass rounded-xl border border-white/5" data-aos="fade-up">
+        <h3 class="text-2xl font-semibold">opticPRO — Détails</h3>
+        <p class="mt-3 text-slate-300">opticPRO est une solution métier destinée aux opticiens qui regroupe la gestion commerciale, la gestion client, la facturation et la planification des rendez‑vous. Elle inclut un module caisse et des exports comptables.</p>
+        <ul class="mt-4 text-sm text-slate-400 space-y-1">
+          <li>Catalogue articles et gestion des stocks</li>
+          <li>Module rendez‑vous et rappels</li>
+          <li>Export comptable & facturation</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIAL / TRUST -->
+  <section class="py-16">
+    <div class="max-w-6xl mx-auto px-6 text-center" data-aos="fade-up">
+      <h2 class="text-2xl font-bold">Ils m'ont fait confiance</h2>
+      <p class="mt-3 text-slate-400 max-w-2xl mx-auto">Entreprises locales et indépendants — projets livrés et maintenus.</p>
+
+      <div class="mt-8 flex flex-wrap justify-center gap-6 items-center text-slate-400">
+        <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?q=80&w=400&auto=format&fit=crop&s=abc" alt="logo1" class="h-10 opacity-80" />
+        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?q=80&w=400&auto=format&fit=crop&s=abc" alt="logo2" class="h-10 opacity-80" />
+        <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?q=80&w=400&auto=format&fit=crop&s=abc" alt="logo3" class="h-10 opacity-80" />
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="py-20 bg-slate-900/20">
+    <div class="max-w-4xl mx-auto px-6">
+      <div class="text-center mb-8" data-aos="fade-up">
+        <h2 class="text-3xl font-bold">Contact</h2>
+        <p class="mt-3 text-slate-400">Discutons de votre projet — devis gratuit et diagnostic.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <form id="contactForm" class="p-6 glass rounded-xl border border-white/5" data-aos="fade-up" action="mailto:M.azizi@outlook.fr" method="post" enctype="text/plain">
+          <label class="block text-sm text-slate-300">Nom complet</label>
+          <input name="name" type="text" class="mt-2 w-full rounded-md p-3 bg-transparent border border-white/10" placeholder="Votre nom" />
+
+          <label class="mt-4 block text-sm text-slate-300">Email</label>
+          <input name="email" type="email" class="mt-2 w-full rounded-md p-3 bg-transparent border border-white/10" placeholder="contact@exemple.com" />
+
+          <label class="mt-4 block text-sm text-slate-300">Message</label>
+          <textarea name="message" class="mt-2 w-full rounded-md p-3 bg-transparent border border-white/10" rows="5" placeholder="Décrivez votre projet..."></textarea>
+
+          <div class="mt-4 flex items-center gap-3">
+            <button type="submit" class="px-5 py-3 rounded-md gradient-hero">Envoyer</button>
+            <button type="reset" class="px-4 py-3 rounded-md border border-white/10">Effacer</button>
+          </div>
+        </form>
+
+        <div class="p-6 rounded-xl glass border border-white/5" data-aos="fade-up" data-aos-delay="80">
+          <h3 class="text-xl font-semibold">Infos</h3>
+          <!-- <p class="mt-3 text-slate-300">AZIZI IT — Développement & solutions digitales</p>
+           <img> -->
+          <ul class="mt-4 text-sm text-slate-400 space-y-2">
+            <li><strong>Localisation :</strong> Toulouse, France</li>
+            <li><strong>Email :</strong> M.azizi@outlook.fr</li>
+            <!-- <li><strong>Email :</strong> contact@azizi-it.fr</li> -->
+            <li><strong>Téléphone :</strong> +33 6 12 34 56 78</li>
+          </ul>
+
+          <!-- <div class="mt-6">
+            <a class="inline-block px-4 py-2 rounded-md border border-white/10" href="#">Mentions légales</a>
+          </div> -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="py-8 text-center text-slate-400 text-sm">
+    <div class="max-w-6xl mx-auto px-6">© <span id="year"></span> AZIZI IT — Tous droits réservés</div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration: 700, once: true });
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Mobile menu toggler
+    const btn = document.getElementById('btnMobile');
+    const mobile = document.getElementById('mobileMenu');
+    btn.addEventListener('click', ()=>{
+      mobile.classList.toggle('hidden');
+    });
+
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', function(e){
+        const href = this.getAttribute('href');
+        if(href.length>1){
+          e.preventDefault();
+          document.querySelector(href).scrollIntoView({behavior:'smooth', block:'start'});
+          // close mobile
+          if(!mobile.classList.contains('hidden')) mobile.classList.add('hidden');
+        }
+      });
+    });
+
+    // Contact form: open mail client with prefilled mailto (uses the email shown in the UI)
+    document.getElementById('contactForm').addEventListener('submit', e=>{
+      e.preventDefault();
+      const form = e.target;
+      const name = form.querySelector('[name="name"]').value || '';
+      const email = form.querySelector('[name="email"]').value || '';
+      const message = form.querySelector('[name="message"]').value || '';
+      const subject = `Contact via site — ${name}`;
+      const body = `Nom: ${name}\nEmail: ${email}\n\n${message}`;
+      const mailto = `mailto:M.azizi@outlook.fr?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      try{
+        window.location.href = mailto;
+        form.reset();
+      }catch(err){
+        alert('Impossible d\'ouvrir le client mail automatiquement. Envoyez un message à M.azizi@outlook.fr');
+      }
+    });
+  </script>
+</body>
+</html>
